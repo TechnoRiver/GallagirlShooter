@@ -7,7 +7,7 @@ Pilot a cyan dragonfly over rivers, dunes and volcanic craters. Dodge diving swa
 <p align="center">
   <a href="docs/gameplay.mp4"><img src="docs/gameplay.webp" width="392" alt="Ten seconds of Gallagirl Shooter gameplay over the rainforest river, with the dragonfly dodging diving insects and firing blue pulses"></a>
   <br>
-  <a href="docs/gameplay.mp4"><strong>Watch 10 seconds of gameplay with sound</strong></a> · MP4
+
 </p>
 
 ## Play the campaign
