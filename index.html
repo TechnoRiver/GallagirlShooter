@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Gallagirl Shooter</title><link href="style.css" rel="stylesheet"></head>
+<body>
+<header><div class="bar">
+<div class="word"><svg width="40" height="34" viewBox="0 0 40 34"><path fill="#81fbe4" d="M20 0 24 19 20 27 16 19Z M0 10 14 16 17 27 9 23Z M40 10 26 16 23 27 31 23Z"/><path fill="#ae92ff" d="m3 21 12 7 1 5-8-4zM37 21l-12 7-1 5 8-4z"/></svg><div class="logo" aria-label="Gallagirl Shooter">GALLA<span>GIRL</span><small>SHOOTER</small></div></div>
+<nav id="tabs"><button data-tab="play">Arcade</button><button data-tab="paths">Flight paths</button><button data-tab="stages">Stages</button></nav>
+<div class="tools"><button id="sound" aria-label="Toggle sound" title="Mute (M)"></button><button id="full" title="Fullscreen" aria-label="Fullscreen"><svg viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></button></div>
+</div></header>
+<main>
+<aside id="left"></aside>
+<div id="center"><div id="glass"><canvas id="screen" width="840" height="1080" aria-label="Arcade playfield"></canvas><div id="loading">Growing terrain…</div>
+</div><div id="mobile"></div>
+<div id="strip"><span id="info"></span><span id="perf"></span></div></div>
+<aside id="right"></aside>
+</main>
+<input type="file" accept=".json,application/json" hidden id="import">
+<div id="toast" role="status"></div>
+<script src="assets/sounds.js"></script><script src="src/sky.js"></script><script src="src/fire.js"></script><script src="src/wings.js"></script><script src="src/space.js"></script><script src="src/routes.js"></script><script src="src/game.js"></script><script src="src/effects.js"></script><script src="src/weather.js"></script><script src="src/paint.js"></script><script src="src/studio.js"></script>
+</body></html>
